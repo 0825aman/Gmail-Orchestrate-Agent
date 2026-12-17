@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="900" height="180" rx="16" fill="#24120F"/>
+<path d="M0 170C180 135 300 170 470 122S740 155 900 88V180H0Z" fill="#EA4335" opacity=".10"/>
+<rect x="735" y="48" width="110" height="72" rx="10" fill="#FFF" opacity=".94"/><path d="M735 52L790 94L845 52" fill="none" stroke="#EA4335" stroke-width="7"/><circle cx="860" cy="135" r="8" fill="#EA4335"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+<text x="55" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" fill="#FFFFFF">Gmail Orchestrate Agent</text>
+<text x="58" y="112" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#FDB4A8">Natural-language inbox automation</text>
+<text x="58" y="145" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#FFFFFF" opacity=".72">Python • FastAPI • LangChain • IBM watsonx.ai • Gmail API</text>
+</svg>
