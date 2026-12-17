@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./assets/project-hero.svg" width="100%" alt="Gmail Orchestrate Agent project banner">
+
+</div>
+
 # Gmail Agentic AI
 
 A locally-runnable Gmail assistant powered by **IBM WatsonX** (`ibm/granite-4-h-small`) and **LangChain**.  
